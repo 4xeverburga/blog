@@ -38,7 +38,7 @@ Tabla de Contenido
 Si hablamos de angular y native federation, tenemos archivos `federation.json` para el registro de los remotos por mf y `remoteEntry.json`
 para almacenar las referencias de los assets.
 
-Pronto vas a ver que esto se vuelve un problema de versionado y gestión de despliegues. Aquí existen las alternativas clásicas de despliegue canario, blue-green y canario. Aunque cada una con sus desafíos.
+Pronto vas a ver que esto se vuelve un problema de versionado y gestión de despliegues. Aquí existen las alternativas clásicas de despliegue blue-green y canario. Aunque cada una con sus desafíos.
 
 (a) tenemos por ejemplo una aplicación shell + mf SPA con despliegue a una CDN.
 
@@ -69,7 +69,7 @@ Pero la carga de microfrontends implica más que tus interfaces REST. La carga d
 
 ¿Y qué sucede cuando hacemos un rollout? Como el shell de native federation (al menos en Angular) hace un pre-load cada que inicia, tenemos una memoria stale que invita a fallos al cargar los assets del mf canario. 
 
-A continuación dos errores casi cómicos, para los despliegues rollout y canario.
+A continuación dos errores casi cómicos, para los despliegues blue-green y rollout.
 
 ![El shell SSR guarda el manifest en memoria; tras el rollout sigue apuntando a chunks que ya no existen](/articles/2026/december/common-mfe-pitfalls/06-ssr-stale-manifest-preload.webp "El shell SSR guarda el manifest en memoria; tras el rollout sigue apuntando a chunks que ya no existen")
 
